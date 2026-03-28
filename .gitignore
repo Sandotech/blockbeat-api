@@ -1,0 +1,69 @@
+## Build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Oo]ut/
+artifacts/
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+## Visual Studio / VS Code (optional local / machine state)
+.vs/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## JetBrains Rider
+.idea/
+*.sln.iml
+
+## NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+project.lock.json
+project.fragment.lock.json
+
+## MSTest / coverage / benchmarks
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+BenchmarkDotNet.Artifacts/
+
+## ASP.NET — local overrides and secrets (never commit real secrets)
+**/appsettings.*.local.json
+secrets.json
+
+## Publish profiles (often contain credentials in *.pubxml.user)
+*.PublishSettings
+*.pubxml.user
+
+## Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## macOS
+.DS_Store
+
+## Linux
+*~
+
+## Env files (local config)
+.env
+.env.*
+!.env.example
+
+## Others
+*.log
+*.tmp
+*.temp
+*.cache
+*.pid

@@ -1,0 +1,6 @@
+@BlockBeat.Api_HostAddress = http://localhost:5078
+
+GET {{BlockBeat.Api_HostAddress}}/api/Crypto/dashboard
+Accept: application/json
+
+###
